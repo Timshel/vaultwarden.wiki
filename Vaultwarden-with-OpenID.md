@@ -3,7 +3,7 @@ This page is mainly to track testing the different clients with the OpenId suppo
 
 ## Template
 
-A test report for each tester could be done. It would need to include:
+A test report will need to include:
 
 Name of tester: @my_name
 \
