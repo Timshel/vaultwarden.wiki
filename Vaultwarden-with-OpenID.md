@@ -12,6 +12,8 @@ Date of test: 2024/07/24
 Client version: xxxx
 \
 Vaultwarden version: either the docker image version or the specific commit used.
+\
+config used mainly `SSO_ENABLED` / `SSO_ONLY`
 
 Tests:
  - [ ] Account creation without invitation (if registration is open)
@@ -27,6 +29,8 @@ Tests:
 Client version: xxxx
 \
 Vaultwarden version: either the docker image version or the specific commit used.
+\
+Config: `SSO_ENABLED=true` / `SSO_ONLY=false` 
 
 Tests:
  - [ ] Account creation without invitation (if registration is open)
