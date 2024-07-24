@@ -1,4 +1,4 @@
-This page is mainly created to track testing the different clients with the OpenId support added, cf [PR](https://github.com/dani-garcia/vaultwarden/pull/3899).
+This page is mainly to track testing the different clients with the OpenId support added, cf [PR](https://github.com/dani-garcia/vaultwarden/pull/3899).
 
 
 ## Template
