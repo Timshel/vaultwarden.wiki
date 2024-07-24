@@ -10,8 +10,8 @@ Client version: xxxx
 Vaultwarden version: either the docker image version or the specific commit used.
 
 Tests:
- - [] Account creation without invitation (if registration is open)
- - [] Account creation with invitation (might be web client only :thinking: )
- - [] Login to account
- - [] Adding a secret
- - [] Reading a secret 
+ - [ ] Account creation without invitation (if registration is open)
+ - [ ] Account creation with invitation (might be web client only :thinking: )
+ - [ ] Login to account
+ - [ ] Adding a secret
+ - [ ] Reading a secret 
